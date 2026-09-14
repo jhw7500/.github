@@ -34,4 +34,3 @@
   |수정 전|수정 후|
   |:-:|:-:|
   |<video src="" />|<video src="" />|
-출처: https://dev-inventory.com/66 [개발자가 들려주는 IT 이야기:티스토리]
